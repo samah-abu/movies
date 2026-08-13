@@ -1,0 +1,47 @@
+@Movies.Dapper_HostAddress = http://localhost:5233
+
+GET {{Movies.Dapper_HostAddress}}/movies
+Accept: application/json
+
+###
+
+GET {{Movies.Dapper_HostAddress}}/movies?page=1&pageSize=5
+Accept: application/json
+
+###
+
+GET {{Movies.Dapper_HostAddress}}/movies/search?q=matrix
+Accept: application/json
+
+###
+
+GET {{Movies.Dapper_HostAddress}}/movies/1
+Accept: application/json
+
+###
+
+POST {{Movies.Dapper_HostAddress}}/movies
+Content-Type: application/json
+
+{
+  "title": "Arrival",
+  "releaseYear": 2016,
+  "genre": "Sci-Fi"
+}
+
+###
+
+PUT {{Movies.Dapper_HostAddress}}/movies/1
+Content-Type: application/json
+
+{
+  "title": "The Shawshank Redemption",
+  "releaseYear": 1994,
+  "genre": "Drama"
+}
+
+###
+
+DELETE {{Movies.Dapper_HostAddress}}/movies/1
+
+###

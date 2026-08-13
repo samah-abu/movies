@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Movies.Contracts/Movies.Contracts.csproj" />
+  <Project Path="Movies.Dapper.Tests/Movies.Dapper.Tests.csproj" />
+  <Project Path="Movies.Dapper/Movies.Dapper.csproj" />
+  <Project Path="Movies.EfCore.Tests/Movies.EfCore.Tests.csproj" />
+  <Project Path="Movies.EfCore/Movies.EfCore.csproj" />
+</Solution>
